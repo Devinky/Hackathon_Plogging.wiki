@@ -29,7 +29,8 @@
 |---------|--------|-----------|----------------|-------------|
 |PL-V-PRESENT|**GET**<br> /plogging/view/{memberKey}|플로깅 기록 조회(현재 달)|**URI Param**<br> `(BigInt)memberKey`<br> **Header**<br> `Authorization : token`|**Status 200 : ok**<br> **Body**<br> JSON<br> `(List<getRecordList>)getRecordList`<br> `{"ploggingRecordKey" : BigInt, "ploggingDistance" : BigInt, "ploggingDate" : LocalDate, "ploggingTime" : "String", "trachCategory" : ArrayList<String>}`|
 |PL-V-OTHER|**GET**<br> /plogging/view/otherMonth/{memberKey}/{selectDate}|플로깅 기록 조회(선택한 달)|**URI Param**<br> • `(BigInt)memberKey`<br> • `(YearMonth "yyyy-MM")selectDate`<br> **Header**<br> `Authorization : token`|**Status 200 : ok**<br> **Body**<br> JSON<br> `(List<getRecordList>)getRecordList`<br> `{"ploggingRecordKey" : BigInt, "ploggingDistance" : BigInt, "ploggingDate" : LocalDate, "ploggingTime" : "String", "trachCategory" : ArrayList<String>}`|
-|PL-V-DETAIL|**GET**<br> /plogging/view/detail/{memberKey}/{recordKey}|플로깅 기록 상세 조회|**URI Param**<br> • `(BigInt)memberKey`<br> • `(BigInt)recordKey`<br> **Header**<br> `Authorization : token`|**Status 200 : ok**<br> **Body**<br> JSON<br> ✔`(ploggingRecordAndCoordinateDto)getRecordDetail`<br>|
+|PL-V-DETAIL|**GET**<br> /plogging/view/detail/{memberKey}/{recordKey}|플로깅 기록 상세 조회|**URI Param**<br> • `(BigInt)memberKey`<br> • `(BigInt)recordKey`<br> **Header**<br> `Authorization : token`|**Status 200 : ok**<br> **Body**<br> JSON<br> ✔`(ploggingRecordAndCoordinateDto)getRecordDetail`|
+|PL-V-DELETE|**GET**<br> /plogging/view/delete/{memberKey}/{recordKey}|플로깅 기록 삭제|**URI Param**<br> • `(BigInt)memberKey`<br> • `(BigInt)recordKey`<br> **Header**<br> `Authorization : token`|**Status 200 : ok**<br> **Body**<br> `(String)삭제 완료`
 
 ### ✔ (PloggingRecordAndCoordinateDto)getRecordDetail 구조
 
