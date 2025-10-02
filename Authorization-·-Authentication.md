@@ -1,11 +1,11 @@
 
-## JSON Web Token
+# JSON Web Token
 ✅ **토큰 기반 인증 · 인가 시스템 설계** <br>
 - REST API에 적합한 세션리스 인증을 구현한다.
 <br>
 
-### 1️⃣ 개요
-✔ 토큰 기반 인증의 특징
+## 1️⃣ 개요
+✔ **토큰 기반 인증의 특징과 효과**
 > 1. 무상태성 <br>
 > 서버가 유저의 세션을 저장할 필요가 없기에 상태 관리에 자원을 사용하지 않는다. <br>
 > 따라서, 무상태로 효율적인 검증이 가능하다.
@@ -15,8 +15,9 @@
 >
 > 3. 무결성 <br>
 > HS256 대칭 키 알고리즘으로 암호화하여 위·변조된 토큰은 유효하지 않은 토큰으로 판단, 무결성이 보장된다. <br>
+<br>
 
-### 2️⃣ 아키텍쳐
+## 2️⃣ 아키텍쳐
 | 요소 | 역할 | 흐름 |
 |---------------|------|-------------------|
 | **JwtProvider** | JWT 생성, 유효성 검사 (`validToken`), 클레임 추출, 인증 객체 (`Authentication`) 생성 담당. **JWT 핵심 로직** | 로그인 성공 시 토큰 생성, 필터에서 토큰 유효성 검사 및 인증 정보 생성 |
@@ -25,10 +26,14 @@
 | **AuthorizationValidate** | 플로깅 API 호출 시, 요청의 토큰에 포함된 회원 ID와 DB에서 조회한 회원 정보가 일치하는지 확인하는 **추가적인 비즈니스 로직 검증** 수행 | API에서 직접 호출되어 토큰과 회원 정보 일치 여부를 검증 |
 | **ExceptionManager**, <br> **AppException**, <br> **ErrorCode** | 전역 예외 처리(`@RestControllerAdvice`) `RuntimeException` 및 `AppException` (커스텀 예외)을 처리하여 일관된 HTTP 상태 코드와 메시지를 응답 반환 | 검증 실패 시 예외 발생 후 일관된 에러 응답 반환 |
 | **WebMvcConfig** | CORS (Cross-Origin Resource Sharing) 설정. 클라이언트(`http://localhost:3000`)에서의 요청 허용, JWT를 포함하는 `Authorization` 헤더 노출하도록 설정 | 클라이언트-서버 통신 환경 설정 |
+<br>
 
-### 3️⃣ 코드 스니펫
-![Security Package](<img width="241" height="302" alt="image" src="https://github.com/user-attachments/assets/d9682d53-7f40-4e29-98e1-c7afb3bcb5a5" />) <br>
+## 3️⃣ 코드 스니펫
+### Security Package <br>
+<img width="241" height="302" alt="image" src="https://github.com/user-attachments/assets/d9682d53-7f40-4e29-98e1-c7afb3bcb5a5" /> <br>
 
-![JwtFilter](<img width="690" height="581" alt="image" src="https://github.com/user-attachments/assets/615fc756-9454-4d74-b54a-12ceb0b87284" />) <br>
+### JwtFilter <br>
+<img width="690" height="581" alt="image" src="https://github.com/user-attachments/assets/615fc756-9454-4d74-b54a-12ceb0b87284" /> <br>
 
-![AuthenticationValidate](<img width="639" height="579" alt="image" src="https://github.com/user-attachments/assets/018a7c56-9b4c-493d-be9c-739281cf6f5e" />)
+### AuthenticationValidate <br>
+<img width="639" height="579" alt="image" src="https://github.com/user-attachments/assets/018a7c56-9b4c-493d-be9c-739281cf6f5e" />)
