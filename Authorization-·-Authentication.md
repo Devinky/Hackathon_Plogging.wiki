@@ -30,7 +30,7 @@
 
 ## 3️⃣ 코드 스니펫
 ### ✔ Security Package <br>
-<img width="241" height="302" alt="image" src="https://github.com/user-attachments/assets/d9682d53-7f40-4e29-98e1-c7afb3bcb5a5" /> <br>
+<img width="218" height="322" alt="image" src="https://github.com/user-attachments/assets/2c27bdd3-f524-4cf2-af0a-55569466d154" /> <br>
 
 ### ✔ JwtFilter <br>
 <img width="690" height="581" alt="image" src="https://github.com/user-attachments/assets/615fc756-9454-4d74-b54a-12ceb0b87284" /> <br>
