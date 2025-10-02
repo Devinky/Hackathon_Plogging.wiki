@@ -29,11 +29,11 @@
 <br>
 
 ## 3️⃣ 코드 스니펫
-### Security Package <br>
+### ✔ Security Package <br>
 <img width="241" height="302" alt="image" src="https://github.com/user-attachments/assets/d9682d53-7f40-4e29-98e1-c7afb3bcb5a5" /> <br>
 
-### JwtFilter <br>
+### ✔ JwtFilter <br>
 <img width="690" height="581" alt="image" src="https://github.com/user-attachments/assets/615fc756-9454-4d74-b54a-12ceb0b87284" /> <br>
 
-### AuthenticationValidate <br>
+### ✔ AuthenticationValidate <br>
 <img width="639" height="579" alt="image" src="https://github.com/user-attachments/assets/018a7c56-9b4c-493d-be9c-739281cf6f5e" />)
