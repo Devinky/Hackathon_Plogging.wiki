@@ -61,5 +61,6 @@
 
 
 ## 🔗 API Publish Documentation
+### ✔ API 작동 테스트 문서 <br>
 [![pngwing com (2)](https://github.com/user-attachments/assets/0056f41f-2a5c-4829-ba6c-7fd2ca7f459a)](https://documenter.getpostman.com/view/24978482/2sB34cq3So) <br>
-　　　👆
+　　👆 [Click]
